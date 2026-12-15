@@ -1,0 +1,2 @@
+@import url("./profile.css");
+nav a[aria-current=page]{text-decoration:underline;font-weight:650;text-underline-offset:.25em}.page{padding:2.65rem 0 3rem}.page h1{margin:0 0 .75rem;font-size:1.88rem;line-height:1.15;letter-spacing:-.025em}.page p{max-width:66ch}.page article h2{font-size:1.2rem}.page article .meta{margin-top:0}@media(max-width:660px){.page{padding-top:1.55rem}.page h1{font-size:1.6rem}}

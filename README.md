@@ -1,6 +1,6 @@
 # Portfólio de Krisley Velasquez
 
-Site estático bilíngue, sem dependências ou rastreadores. Abra o index.html para revisar; a versão em inglês está em en/index.html.
+Site estático bilíngue, sem dependências ou rastreadores. Páginas em português: `/`, `/projetos/` e `/sobre/`. Páginas em inglês: `/en/`, `/en/projects/` e `/en/about/`. Use um servidor HTTP estático na raiz para revisar a navegação localmente.
 
 ## GitHub Pages
 
